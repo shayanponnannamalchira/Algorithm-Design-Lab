@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^cd \"c:\\\\Users\\\\Shayan\\\\Documents\\\\College\\\\4th Sem\\\\Algorithm&Design Lab\" ; python 2_merge_sort\\.py$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
